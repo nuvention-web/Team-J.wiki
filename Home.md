@@ -20,4 +20,4 @@ Unit testing/Integration testing/Component interface testing/System testing/Oper
 **Diagram of Overall Architecture**
 
 
-![Answerly Website Framework](https://drive.google.com/file/d/0B9GDDA3vZuKZVHF1M2NOcFBUSkU/view?usp=sharing).
+![Answerly Website Framework](https://github.com/nuvention-web/Team-J/blob/master/docs/assets/img/Architecture.png)
