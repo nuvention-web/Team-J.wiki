@@ -3,7 +3,7 @@
 
 - Git Norms :
   - Front-end: HTML, CSS, Javascript.
-  - Back-end: Java, Oracle.
+  - Back-end: Java, MySQL.
 
 
 - Test Framework and Release Procedures : 
