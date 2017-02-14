@@ -3,7 +3,7 @@
 
 - Git Norms :
   - Front-end: HTML, CSS, Javascript.
-  - Back-end: Java, MySQL.
+  - Back-end: Node.js, express.js, MongoDB, MEAN Stack.
 
 
 - Test Framework and Release Procedures : 
@@ -16,6 +16,8 @@
 - Link to additional technical resources : 
   - [HTML](http://www.w3schools.com/html/)
   - [JavaScript](https://google-styleguide.googlecode.com)
+  - [Node.js](https://www.tutorialspoint.com/nodejs/)
+  - [MEAN Stack](http://www.bradoncode.com/tutorials/learn-mean-stack-tutorial/)
 
 
 **Diagram of Overall Architecture**
