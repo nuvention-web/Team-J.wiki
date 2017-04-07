@@ -2,8 +2,8 @@
 [Answerly](https://nuvention-web.github.io/Team-J/index.html)
 
 - Git Norms :
-  - Front-end: HTML, CSS, Javascript.
-  - Back-end: Node.js, express.js, MongoDB, MEAN Stack.
+  - Front-end: HTML, CSS, Javascript, AngularJS.
+  - Back-end: Node.js, express.js, MongoDB.
 
 
 - Test Framework and Release Procedures : 
@@ -23,4 +23,4 @@
 **Diagram of Overall Architecture**
 
 
-![Answerly Website Framework](https://github.com/nuvention-web/Team-J/blob/master/docs/assets/img/New_Architecture.png)
+![Answerly Website Framework](https://github.com/nuvention-web/Team-J/blob/master/docs/assets/img/Architecture.png)
