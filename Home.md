@@ -3,7 +3,7 @@
 
 - Git Norms :
   - Front-end: HTML, CSS, Javascript, AngularJS.
-  - Back-end: Node.js, express.js, MongoDB.
+  - Back-end: Node.js, express.js, mySQL.
 
 
 - Test Framework and Release Procedures : 
