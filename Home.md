@@ -1,4 +1,4 @@
-# This is NUVention - Team J, RateMyClass(TBD).
+# This is NUVention - Team J, CoEva.
 [CoEva](https://nuvention-web.github.io/Team-J/index.html)
 
 - Git Norms :
