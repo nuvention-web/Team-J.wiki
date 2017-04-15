@@ -1,5 +1,5 @@
 # This is NUVention - Team J, RateMyClass(TBD).
-[RateMyClass(TBD)](https://nuvention-web.github.io/Team-J/index.html)
+[CoEva](https://nuvention-web.github.io/Team-J/index.html)
 
 - Git Norms :
   - Front-end: HTML, CSS, Javascript, AngularJS.
